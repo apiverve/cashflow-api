@@ -25,27 +25,29 @@ declare module '@apiverve/cashflow' {
 
 
   interface CashFlowStatementData {
-      ticker:        null | string;
-      company:       null | string;
-      cik:           null | string;
-      fiscalYear:    number | null;
-      fiscalQuarter: number | null;
-      filingType:    null | string;
-      filingDate:    Date | null;
-      periodEnd:     Date | null;
-      cashFlow:      CashFlow;
-      metrics:       Metrics;
-      formatted:     Formatted;
+      ticker:         null | string;
+      company:        null | string;
+      cik:            null | string;
+      fiscalYear:     number | null;
+      fiscalQuarter:  number | null;
+      filingType:     null | string;
+      filingDate:     Date | null;
+      periodEnd:      Date | null;
+      periodType:     null | string;
+      cashFlow:       CashFlow;
+      cashFlowPeriod: null | string;
+      metrics:        Metrics;
+      formatted:      Formatted;
   }
   
   interface CashFlow {
       operatingCashFlow:   number | null;
       capitalExpenditures: number | null;
+      freeCashFlow:        number | null;
       investingCashFlow:   number | null;
       financingCashFlow:   number | null;
       dividendsPaid:       number | null;
       shareRepurchases:    number | null;
-      freeCashFlow:        number | null;
   }
   
   interface Formatted {

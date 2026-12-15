@@ -128,32 +128,34 @@ async function makeRequest() {
     "ticker": "AAPL",
     "company": "Apple Inc.",
     "cik": "0000320193",
-    "fiscalYear": 2025,
+    "fiscalYear": 2026,
     "fiscalQuarter": 4,
     "filingType": "10-K",
-    "filingDate": "2025-10-31",
-    "periodEnd": "2025-09-27",
+    "filingDate": "2026-11-03",
+    "periodEnd": "2026-09-26",
+    "periodType": "annual",
     "cashFlow": {
-      "operatingCashFlow": 111482000000,
-      "capitalExpenditures": 12715000000,
-      "investingCashFlow": 15195000000,
-      "financingCashFlow": -120686000000,
-      "dividendsPaid": 15421000000,
-      "shareRepurchases": 90711000000,
-      "freeCashFlow": 98767000000
+      "operatingCashFlow": 145097000000,
+      "capitalExpenditures": 9041000000,
+      "freeCashFlow": 136056000000,
+      "investingCashFlow": -17280000000,
+      "financingCashFlow": -127446000000,
+      "dividendsPaid": 15721000000,
+      "shareRepurchases": 86390000000
     },
+    "cashFlowPeriod": "annual",
     "metrics": {
-      "fcfMargin": 23.73,
-      "operatingCashFlowMargin": 26.79,
-      "capexToRevenue": 3.06,
-      "cashFlowToNetIncome": 1,
-      "dividendPayoutRatio": 13.77,
-      "fcfPerShare": 6.5824
+      "fcfMargin": 28.41,
+      "operatingCashFlowMargin": 30.3,
+      "capexToRevenue": 1.89,
+      "cashFlowToNetIncome": 1.1,
+      "dividendPayoutRatio": 11.89,
+      "fcfPerShare": 9.2427
     },
     "formatted": {
-      "operatingCashFlow": "$111.48B",
-      "freeCashFlow": "$98.77B",
-      "capitalExpenditures": "$12.71B"
+      "operatingCashFlow": "$145.10B",
+      "freeCashFlow": "$136.06B",
+      "capitalExpenditures": "$9.04B"
     }
   }
 }
