@@ -56,8 +56,14 @@ namespace APIVerve.API.CashFlowStatement
         [JsonProperty("periodEnd")]
         public DateTimeOffset? PeriodEnd { get; set; }
 
+        [JsonProperty("periodType")]
+        public string PeriodType { get; set; }
+
         [JsonProperty("cashFlow")]
         public CashFlow CashFlow { get; set; }
+
+        [JsonProperty("cashFlowPeriod")]
+        public string CashFlowPeriod { get; set; }
 
         [JsonProperty("metrics")]
         public Metrics Metrics { get; set; }
@@ -74,6 +80,9 @@ namespace APIVerve.API.CashFlowStatement
         [JsonProperty("capitalExpenditures")]
         public long? CapitalExpenditures { get; set; }
 
+        [JsonProperty("freeCashFlow")]
+        public long? FreeCashFlow { get; set; }
+
         [JsonProperty("investingCashFlow")]
         public long? InvestingCashFlow { get; set; }
 
@@ -85,9 +94,6 @@ namespace APIVerve.API.CashFlowStatement
 
         [JsonProperty("shareRepurchases")]
         public long? ShareRepurchases { get; set; }
-
-        [JsonProperty("freeCashFlow")]
-        public long? FreeCashFlow { get; set; }
     }
 
     public partial class Formatted
@@ -114,7 +120,7 @@ namespace APIVerve.API.CashFlowStatement
         public double? CapexToRevenue { get; set; }
 
         [JsonProperty("cashFlowToNetIncome")]
-        public long? CashFlowToNetIncome { get; set; }
+        public double? CashFlowToNetIncome { get; set; }
 
         [JsonProperty("dividendPayoutRatio")]
         public double? DividendPayoutRatio { get; set; }
