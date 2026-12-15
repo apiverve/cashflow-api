@@ -64,7 +64,9 @@ class CashflowData {
   String? filingType;
   String? filingDate;
   String? periodEnd;
+  String? periodType;
   CashflowDataCashflow? cashFlow;
+  String? cashFlowPeriod;
   CashflowDataMetrics? metrics;
   CashflowDataFormatted? formatted;
 
@@ -77,7 +79,9 @@ class CashflowData {
     this.filingType,
     this.filingDate,
     this.periodEnd,
+    this.periodType,
     this.cashFlow,
+    this.cashFlowPeriod,
     this.metrics,
     this.formatted,
   });
@@ -91,7 +95,9 @@ class CashflowData {
       filingType: json['filingType'],
       filingDate: json['filingDate'],
       periodEnd: json['periodEnd'],
+      periodType: json['periodType'],
       cashFlow: json['cashFlow'] != null ? CashflowDataCashflow.fromJson(json['cashFlow']) : null,
+      cashFlowPeriod: json['cashFlowPeriod'],
       metrics: json['metrics'] != null ? CashflowDataMetrics.fromJson(json['metrics']) : null,
       formatted: json['formatted'] != null ? CashflowDataFormatted.fromJson(json['formatted']) : null,
     );
@@ -100,30 +106,30 @@ class CashflowData {
 class CashflowDataCashflow {
   num? operatingCashFlow;
   num? capitalExpenditures;
+  num? freeCashFlow;
   num? investingCashFlow;
   num? financingCashFlow;
   num? dividendsPaid;
   num? shareRepurchases;
-  num? freeCashFlow;
 
   CashflowDataCashflow({
     this.operatingCashFlow,
     this.capitalExpenditures,
+    this.freeCashFlow,
     this.investingCashFlow,
     this.financingCashFlow,
     this.dividendsPaid,
     this.shareRepurchases,
-    this.freeCashFlow,
   });
 
   factory CashflowDataCashflow.fromJson(Map<String, dynamic> json) => CashflowDataCashflow(
       operatingCashFlow: json['operatingCashFlow'],
       capitalExpenditures: json['capitalExpenditures'],
+      freeCashFlow: json['freeCashFlow'],
       investingCashFlow: json['investingCashFlow'],
       financingCashFlow: json['financingCashFlow'],
       dividendsPaid: json['dividendsPaid'],
       shareRepurchases: json['shareRepurchases'],
-      freeCashFlow: json['freeCashFlow'],
     );
 }
 
